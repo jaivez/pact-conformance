@@ -1,0 +1,70 @@
+{
+  "pact_version": 2,
+  "block_height": 945483,
+  "namespaces": {
+    "jaivez": {
+      "ns": "jaivez",
+      "sat": "1348614034936532",
+      "worlds": {
+        "ordinalspunk": {
+          "ns": "jaivez",
+          "world": "ordinalspunk",
+          "sat": "1348614034936532",
+          "avatars": {
+            "punk-1": {
+              "ns": "jaivez",
+              "world": "ordinalspunk",
+              "name": "punk-1",
+              "sat": "1348614034936532",
+              "transitions": [
+                {
+                  "ns": "jaivez",
+                  "world": "ordinalspunk",
+                  "name": "punk-1",
+                  "action": "ACTIVATE",
+                  "data": {}
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "neuralnet": {
+      "ns": "neuralnet",
+      "sat": "1168224522819600",
+      "worlds": {
+        "transformer-v1": {
+          "ns": "neuralnet",
+          "world": "transformer-v1",
+          "sat": "1168224522819600",
+          "avatars": {
+            "model-001": {
+              "ns": "neuralnet",
+              "world": "transformer-v1",
+              "name": "model-001",
+              "sat": "1168224522819600",
+              "transitions": [
+                {
+                  "ns": "neuralnet",
+                  "world": "transformer-v1",
+                  "name": "model-001",
+                  "action": "CHECKPOINT",
+                  "data": {
+                    "epoch": 0,
+                    "loss": null,
+                    "accuracy": null,
+                    "weights_hash": "sha256:genesis",
+                    "dataset_hash": "sha256:genesis",
+                    "params": 0,
+                    "note": "genesis checkpoint"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
